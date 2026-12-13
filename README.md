@@ -10,4 +10,4 @@ If anyone wants to use it, go ahead.
 
 I am also not the best at writing stuff. However, I will try to use only a basic grammar-check tool when writing these tutorials.
 
-
+Note: If this setup later moves to its own PC, that PC might be used for robotics, ML and RL research and projects. I will not count running my own models as using AI.
